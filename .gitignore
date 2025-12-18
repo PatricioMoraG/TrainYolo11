@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.env
+.venv
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# YOLO / Training outputs
+*.pt
+!yolo11*.pt
+runs/
+output/
+models/
+organized_dataset/
+*.yaml
+!dataset_example.yaml
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
